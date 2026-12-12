@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Proyectos · PEC2 · Estudio</title>
+  <meta name="description" content="Temario, tests por temas y simulacro de examen para preparar el segundo parcial de Proyectos (GITI).">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="cabecera">
+    <div class="cabecera-interior">
+      <div class="marca">
+        <span class="marca-simbolo" aria-hidden="true">P</span>
+        <div>
+          <h1 class="marca-titulo">Proyectos · PEC2</h1>
+          <p class="marca-subtitulo">Apuntes, tests y simulacro de examen</p>
+        </div>
+      </div>
+
+      <nav class="pestanas" aria-label="Secciones">
+        <button class="pestana activa" data-tab="temario" role="tab" aria-selected="true">
+          <span class="pestana-icono" aria-hidden="true">☰</span> Temario
+        </button>
+        <button class="pestana" data-tab="tests" role="tab" aria-selected="false">
+          <span class="pestana-icono" aria-hidden="true">✎</span> Tests por tema
+        </button>
+        <button class="pestana" data-tab="simulacro" role="tab" aria-selected="false">
+          <span class="pestana-icono" aria-hidden="true">⏱</span> Simulacro
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="principal" class="principal">
+    <!-- TEMARIO -->
+    <section id="vista-temario" class="vista activa" role="tabpanel">
+      <div class="temario-layout">
+        <aside class="temario-menu" aria-label="Temas">
+          <p class="menu-etiqueta">Temas</p>
+          <div id="lista-temas" class="lista-temas"></div>
+          <div class="menu-pie">
+            <p><strong id="total-preguntas">0</strong> preguntas en el banco</p>
+            <p class="menu-nota">Los apuntes resumen el material del curso: transparencias T06, T07, T10, documento T08 y L04 de seguridad y salud laboral.</p>
+          </div>
+        </aside>
+        <article id="contenido-tema" class="contenido-tema" aria-live="polite"></article>
+      </div>
+    </section>
+
+    <!-- TESTS -->
+    <section id="vista-tests" class="vista" role="tabpanel" hidden>
+      <div id="tests-root"></div>
+    </section>
+
+    <!-- SIMULACRO -->
+    <section id="vista-simulacro" class="vista" role="tabpanel" hidden>
+      <div id="simulacro-root"></div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <p>Material de estudio elaborado a partir de los documentos y tests facilitados. Las preguntas con la etiqueta <span class="chip chip-ia">IA</span> han sido generadas por IA; las demás proceden del banco de tests entregado.</p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
